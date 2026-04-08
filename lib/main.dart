@@ -85,7 +85,7 @@ class _MainNavigationPageState extends State<MainNavigationPage> {
           color: Colors.white,
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(0.08),
+              color: Colors.black.withAlpha(15),
               blurRadius: 20,
               offset: const Offset(0, -4),
             ),
@@ -104,7 +104,7 @@ class _MainNavigationPageState extends State<MainNavigationPage> {
                     duration: const Duration(milliseconds: 200),
                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                     decoration: BoxDecoration(
-                      color: selected ? const Color(0xFF4361EE).withOpacity(0.12) : Colors.transparent,
+                      color: selected ? const Color(0xFF4361EE).withAlpha(15) : Colors.transparent,
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Column(
@@ -202,7 +202,7 @@ class HomePage extends StatelessWidget {
     return Container(
       width: 36, height: 36,
       decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(10),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.06), blurRadius: 6)]),
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 6)]),
       child: Icon(icon, size: 20, color: Colors.grey[700]),
     );
   }
@@ -218,7 +218,7 @@ class HomePage extends StatelessWidget {
         ),
         borderRadius: BorderRadius.circular(20),
         boxShadow: [
-          BoxShadow(color: const Color(0xFF4361EE).withOpacity(0.4), blurRadius: 20, offset: const Offset(0, 8)),
+          BoxShadow(color: const Color(0xFF4361EE).withAlpha(15), blurRadius: 20, offset: const Offset(0, 8)),
         ],
       ),
       child: Column(
@@ -251,7 +251,7 @@ class HomePage extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
-        color: Colors.white.withOpacity(0.18),
+        color: Colors.white.withAlpha(15),
         borderRadius: BorderRadius.circular(20),
       ),
       child: Text(label, style: const TextStyle(color: Colors.white, fontSize: 11)),
@@ -274,7 +274,7 @@ class HomePage extends StatelessWidget {
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(16),
-                boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.07), blurRadius: 10)],
+                boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 10)],
               ),
               child: Icon(a['icon'] as IconData, color: const Color(0xFF4361EE), size: 26),
             ),
@@ -316,14 +316,14 @@ class HomePage extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
       decoration: BoxDecoration(
         color: Colors.white, borderRadius: BorderRadius.circular(14),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.04), blurRadius: 8)],
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 8)],
       ),
       child: Row(
         children: [
           Container(
             width: 42, height: 42,
             decoration: BoxDecoration(
-              color: (t['bg'] as Color).withOpacity(0.12),
+              color: (t['bg'] as Color).withAlpha(15),
               borderRadius: BorderRadius.circular(12),
             ),
             child: Icon(t['icon'] as IconData, color: t['bg'] as Color, size: 20),
@@ -410,7 +410,7 @@ class ReportsPage extends StatelessWidget {
       padding: const EdgeInsets.all(22),
       decoration: BoxDecoration(
         color: Colors.white, borderRadius: BorderRadius.circular(20),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.07), blurRadius: 14)],
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 14)],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -440,7 +440,7 @@ class ReportsPage extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
       decoration: BoxDecoration(
         color: Colors.white, borderRadius: BorderRadius.circular(14),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.04), blurRadius: 8)],
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 8)],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -536,7 +536,7 @@ class _CardsPageState extends State<CardsPage> {
         ),
         borderRadius: BorderRadius.circular(22),
         boxShadow: [
-          BoxShadow(color: Colors.black.withOpacity(0.3), blurRadius: 20, offset: const Offset(0, 10)),
+          BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 20, offset: const Offset(0, 10)),
         ],
       ),
       child: Column(
@@ -547,7 +547,7 @@ class _CardsPageState extends State<CardsPage> {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Container(width: 36, height: 24,
-                decoration: BoxDecoration(color: const Color(0xFFFFA500).withOpacity(0.8), borderRadius: BorderRadius.circular(4)),
+                decoration: BoxDecoration(color: const Color(0xFFFFA500).withAlpha(15), borderRadius: BorderRadius.circular(4)),
               ),
               const Text('BANK', style: TextStyle(color: Colors.white70, fontWeight: FontWeight.bold, letterSpacing: 2)),
             ],
@@ -592,8 +592,8 @@ class _CardsPageState extends State<CardsPage> {
         Container(
           width: 56, height: 56,
           decoration: BoxDecoration(
-            color: color.withOpacity(0.1), borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: color.withOpacity(0.3)),
+            color: color.withAlpha(15), borderRadius: BorderRadius.circular(16),
+            border: Border.all(color: color.withAlpha(15)),
           ),
           child: Icon(icon, color: color, size: 24),
         ),
@@ -609,7 +609,7 @@ class _CardsPageState extends State<CardsPage> {
       padding: const EdgeInsets.all(18),
       decoration: BoxDecoration(
         color: Colors.white, borderRadius: BorderRadius.circular(16),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.05), blurRadius: 10)],
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 10)],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -649,11 +649,11 @@ class _CardsPageState extends State<CardsPage> {
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
           decoration: BoxDecoration(
             color: Colors.white, borderRadius: BorderRadius.circular(14),
-            boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.04), blurRadius: 8)],
+            boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 8)],
           ),
           child: Row(
             children: [
-              CircleAvatar(radius: 20, backgroundColor: const Color(0xFF4361EE).withOpacity(0.1),
+              CircleAvatar(radius: 20, backgroundColor: const Color(0xFF4361EE).withAlpha(15),
                 child: const Icon(Icons.savings_rounded, color: Color(0xFF4361EE), size: 20)),
               const SizedBox(width: 14),
               Expanded(child: Column(
@@ -709,7 +709,7 @@ class ProfilePage extends StatelessWidget {
                     Container(
                       padding: const EdgeInsets.all(4),
                       decoration: BoxDecoration(color: Colors.white, shape: BoxShape.circle,
-                        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.1), blurRadius: 4)]),
+                        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 4)]),
                       child: const Icon(Icons.edit_rounded, size: 16, color: Color(0xFF4361EE)),
                     ),
                   ],
@@ -752,7 +752,7 @@ class ProfilePage extends StatelessWidget {
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
         color: Colors.white, borderRadius: BorderRadius.circular(18),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.06), blurRadius: 12)],
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 12)],
       ),
       child: Column(
         children: items.map((item) {
@@ -785,7 +785,7 @@ class ProfilePage extends StatelessWidget {
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
         color: Colors.white, borderRadius: BorderRadius.circular(18),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.06), blurRadius: 12)],
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 12)],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -815,7 +815,7 @@ class ProfilePage extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         color: Colors.white, borderRadius: BorderRadius.circular(18),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.06), blurRadius: 12)],
+        boxShadow: [BoxShadow(color: Colors.black.withAlpha(15), blurRadius: 12)],
       ),
       child: Column(
         children: options.asMap().entries.map((e) {
@@ -826,7 +826,7 @@ class ProfilePage extends StatelessWidget {
                 leading: Container(
                   width: 36, height: 36,
                   decoration: BoxDecoration(
-                    color: (opt['color'] as Color).withOpacity(0.1),
+                    color: (opt['color'] as Color).withAlpha(15),
                     borderRadius: BorderRadius.circular(10),
                   ),
                   child: Icon(opt['icon'] as IconData, color: opt['color'] as Color, size: 18),
