@@ -797,7 +797,7 @@ class ProfilePage extends StatelessWidget {
           ]),
           const SizedBox(height: 10),
           const Text(
-            'I\'m a Computer Science student at IUB, passionate about building meaningful software. I believe financial literacy is key to living a balanced student life. Outside of coding, I enjoy playing football, exploring new technologies, and collaborating on real-world projects with friends.',
+            'I\'m a Computer Science student at IUB, passionate about building meaningful software. I believe financial literacy is key to living a balanced student life. Outside of coding, I enjoy working out and, exploring new technologies, and collaborating on real-world projects with friends.',
             style: TextStyle(fontSize: 14, color: Color(0xFF3A3A5C), height: 1.6),
           ),
         ],
